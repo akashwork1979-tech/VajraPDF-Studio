@@ -61,6 +61,7 @@ class PdfToolkitRepository(private val context: Context) {
                 context.contentResolver.openOutputStream(outputUri)?.use { out ->
                     input.copyTo(out)
                 } ?: error("Cannot open destination stream")
+                Unit
             }
         }
     }
