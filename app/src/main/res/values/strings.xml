@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VajraPDF Studio</string>
+    <string name="esign_studio_label">E-Sign Studio (टोकन / सिग्नेचर)</string>
+</resources>

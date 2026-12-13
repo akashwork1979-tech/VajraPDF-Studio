@@ -1,0 +1,8 @@
+{
+  "name": "VajraPDF Studio",
+  "description": "Offline-first Native Android PDF Reader, E-Sign Studio & Utility Suite in Kotlin and Jetpack Compose with an interactive Material 3 simulator and complete Gradle project export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

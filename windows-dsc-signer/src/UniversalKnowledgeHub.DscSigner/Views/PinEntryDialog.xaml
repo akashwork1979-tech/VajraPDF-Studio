@@ -1,0 +1,57 @@
+<Window x:Class="UniversalKnowledgeHub.DscSigner.Views.PinEntryDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="USB DSC Token PIN Authentication"
+        Width="430"
+        SizeToContent="Height"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize"
+        Background="#FFFFFF">
+    <StackPanel Margin="22">
+        <TextBlock Text="Verify USB DSC Token PIN"
+                   FontSize="17"
+                   FontWeight="Bold"
+                   Foreground="#0F172A"/>
+        <TextBlock x:Name="TokenSummaryText"
+                   Margin="0,6,0,12"
+                   TextWrapping="Wrap"
+                   FontSize="12"
+                   Foreground="#475569"/>
+
+        <Border Background="#F8FAFC" BorderBrush="#E2E8F0" BorderThickness="1" CornerRadius="8" Padding="10" Margin="0,0,0,14">
+            <TextBlock Text="Security Notice: Your PIN is verified directly by the USB DSC hardware token. It is NEVER saved, NEVER logged, and NEVER sent to any server. Repeated wrong PINs will lock your token per hardware retry limits."
+                       FontSize="11"
+                       TextWrapping="Wrap"
+                       Foreground="#334155"/>
+        </Border>
+
+        <TextBlock Text="Enter USB Token User PIN" FontSize="12" FontWeight="SemiBold" Foreground="#1E293B" Margin="0,0,0,6"/>
+        <PasswordBox x:Name="PinPasswordBox"
+                     Height="36"
+                     Padding="8,6"
+                     FontSize="14"
+                     KeyDown="PinPasswordBox_KeyDown"/>
+
+        <TextBlock x:Name="ErrorBanner"
+                   Margin="0,8,0,0"
+                   FontSize="12"
+                   Foreground="#B91C1C"
+                   TextWrapping="Wrap"
+                   Visibility="Collapsed"/>
+
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,18,0,0">
+            <Button Content="Cancel"
+                    Width="92"
+                    Height="34"
+                    Margin="0,0,8,0"
+                    Click="Cancel_Click"/>
+            <Button Content="Authenticate &amp; Sign"
+                    Width="156"
+                    Height="34"
+                    Background="#0F4C5C"
+                    Foreground="White"
+                    FontWeight="SemiBold"
+                    Click="Confirm_Click"/>
+        </StackPanel>
+    </StackPanel>
+</Window>

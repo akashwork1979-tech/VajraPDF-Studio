@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path
+        name="pdf_cache"
+        path="/" />
+    <files-path
+        name="signed_documents"
+        path="signed/" />
+    <files-path
+        name="windows_signed"
+        path="windows_signed/" />
+    <files-path
+        name="exported_images"
+        path="exports/" />
+</paths>
